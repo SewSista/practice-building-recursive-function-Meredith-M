@@ -19,12 +19,17 @@ reverseString(""); // Outputs: ""
 function reverseString(inputString) {
 // base case
     if (inputString.length === 1) {   // adding the condition for the length to equal 1 for this output to run
-        console.log(`Single string "${inputString}".`);
-        return;
+        return inputString;
     }
-// recursive case
-    else flippedString = inputString.slice(-1);
-        for (let i = 0; i< flippedString.length; i++)
-        console.log(`I put my thing down, flip it and reverse it: "${flippedString}"!`);
+// recursive case   return str[str.length - 1] + reverseString(str.slice(0, -1));
+    return inputString[inputString.length - 1] + reverseString(inputString.slice(0, -1));
+        //console.log(`I put my thing down, flip it and reverse it: "${inputString}"!`);
 }
-reverseString("Abcd");
+//reverseString("Abcd");
+
+console.log(reverseString("Break Dance"));
+console.log(reverseString("Hip Hop"));
+console.log(reverseString("Boogie"));
+console.log(reverseString("Disco"));
+console.log(reverseString("Fly"));
+console.log(reverseString("B"));
